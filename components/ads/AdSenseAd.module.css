@@ -1,0 +1,36 @@
+.ad {
+  width: 100%;
+  margin-block: var(--space-5);
+  overflow: hidden;
+  border: 1px solid var(--border);
+  border-radius: var(--radius-lg);
+  background: var(--surface-soft);
+  text-align: center;
+}
+
+.label {
+  display: block;
+  padding: var(--space-2);
+  color: var(--text-muted);
+  font-size: 0.75rem;
+  letter-spacing: 0.04em;
+}
+
+.placeholder {
+  display: grid;
+  min-height: 250px;
+  place-items: center;
+  color: var(--text-muted);
+  font-weight: 700;
+}
+
+.large .placeholder {
+  min-height: 280px;
+}
+
+@media (max-width: 47.99rem) {
+  .placeholder,
+  .large .placeholder {
+    min-height: 250px;
+  }
+}

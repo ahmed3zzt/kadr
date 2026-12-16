@@ -1,0 +1,14 @@
+.badge {
+  display: inline-flex;
+  min-height: 1.875rem;
+  align-items: center;
+  gap: var(--space-1);
+  padding: 0.15rem var(--space-2);
+  border: 1px solid rgb(227 168 43 / 28%);
+  border-radius: var(--radius-pill);
+  background: rgb(9 9 9 / 72%);
+  color: var(--accent-hover);
+  font-size: 0.82rem;
+  font-weight: 700;
+  line-height: 1;
+}

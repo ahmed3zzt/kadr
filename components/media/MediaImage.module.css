@@ -1,0 +1,9 @@
+.placeholder {
+  display: grid;
+  height: 100%;
+  place-items: center;
+  align-content: center;
+  gap: var(--space-3);
+  background: var(--surface-soft);
+  color: var(--text-faint);
+}

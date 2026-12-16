@@ -1,0 +1,163 @@
+.page {
+  padding-block: clamp(2rem, 5vw, 3.5rem) var(--space-8);
+}
+
+.state {
+  padding-block: var(--space-8);
+}
+
+.backLink {
+  display: inline-flex;
+  align-items: center;
+  gap: var(--space-2);
+  margin-bottom: var(--space-6);
+  color: var(--accent-hover);
+  font-weight: 700;
+}
+
+.header {
+  display: grid;
+  grid-template-columns: minmax(11rem, 16.25rem) minmax(0, 1fr);
+  gap: clamp(1.5rem, 4vw, 3rem);
+  align-items: start;
+}
+
+.posterWrap {
+  position: relative;
+  overflow: hidden;
+  aspect-ratio: 2 / 3;
+  border: 1px solid var(--border);
+  border-radius: var(--radius-xl);
+  background: var(--surface);
+}
+
+.poster,
+.still {
+  object-fit: cover;
+}
+
+.eyebrow {
+  margin: 0 0 var(--space-3);
+  color: var(--accent-hover);
+  font-weight: 700;
+}
+
+.header h1 {
+  margin: 0;
+  font-size: clamp(2.8rem, 6vw, 4.6rem);
+  line-height: 1.3;
+}
+
+.meta,
+.episodeMeta {
+  display: flex;
+  flex-wrap: wrap;
+  gap: var(--space-4);
+  margin-top: var(--space-4);
+  color: var(--text-muted);
+  font-weight: 600;
+}
+
+.meta span,
+.episodeMeta span {
+  display: inline-flex;
+  align-items: center;
+  gap: var(--space-2);
+}
+
+.overview {
+  max-width: 48rem;
+  margin: var(--space-5) 0 0;
+  color: var(--text-muted);
+  font-size: 1.05rem;
+  line-height: 1.9;
+}
+
+.episodes {
+  margin-top: clamp(3rem, 6vw, 5rem);
+  padding-top: clamp(2rem, 4vw, 3rem);
+  border-top: 1px solid var(--border);
+}
+
+.episodes h2 {
+  margin: 0 0 var(--space-5);
+  font-size: clamp(2rem, 4vw, 3rem);
+}
+
+.episodeList {
+  display: grid;
+  gap: var(--space-4);
+}
+
+.episode {
+  display: grid;
+  grid-template-columns: minmax(14rem, 20rem) minmax(0, 1fr);
+  overflow: hidden;
+  border: 1px solid var(--border);
+  border-radius: var(--radius-lg);
+  background: var(--surface-soft);
+}
+
+.stillWrap {
+  position: relative;
+  min-height: 11rem;
+  background: var(--surface);
+}
+
+.episodeNumber {
+  position: absolute;
+  inset-block-start: var(--space-3);
+  inset-inline-start: var(--space-3);
+  display: grid;
+  min-width: 2.25rem;
+  height: 2.25rem;
+  place-items: center;
+  padding-inline: var(--space-2);
+  border-radius: var(--radius-md);
+  background: var(--accent);
+  color: var(--accent-ink);
+  font-weight: 800;
+}
+
+.episodeBody {
+  padding: var(--space-5);
+}
+
+.episodeTitle {
+  display: flex;
+  align-items: flex-start;
+  justify-content: space-between;
+  gap: var(--space-4);
+}
+
+.episodeTitle h3 {
+  margin: 0;
+  font-size: 1.55rem;
+  line-height: 1.4;
+}
+
+.episodeMeta {
+  margin-top: var(--space-2);
+  font-size: 0.92rem;
+}
+
+.episodeBody p {
+  margin: var(--space-3) 0 0;
+  color: var(--text-muted);
+  line-height: 1.85;
+}
+
+@media (max-width: 47.99rem) {
+  .header,
+  .episode {
+    grid-template-columns: 1fr;
+  }
+
+  .posterWrap {
+    width: min(13rem, 52vw);
+  }
+
+  .stillWrap {
+    aspect-ratio: 16 / 9;
+  }
+}

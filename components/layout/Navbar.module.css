@@ -1,0 +1,146 @@
+.header {
+  position: sticky;
+  inset-block-start: 0;
+  z-index: 50;
+  border-bottom: 1px solid transparent;
+  background: rgb(9 9 9 / 72%);
+  backdrop-filter: blur(14px);
+  transition:
+    background var(--transition-base),
+    border-color var(--transition-base);
+}
+
+.scrolled {
+  border-bottom-color: var(--border);
+  background: rgb(9 9 9 / 92%);
+}
+
+.inner {
+  display: flex;
+  min-height: var(--header-height);
+  align-items: center;
+  justify-content: space-between;
+  gap: var(--space-5);
+}
+
+.brand {
+  display: inline-flex;
+  align-items: center;
+  gap: var(--space-3);
+  min-height: 2.75rem;
+}
+
+.brandMark {
+  display: grid;
+  width: 2.75rem;
+  height: 2.75rem;
+  place-items: center;
+  border-radius: var(--radius-md);
+  background: var(--accent);
+  color: var(--accent-ink);
+  box-shadow: 0 0.75rem 2rem rgb(227 168 43 / 18%);
+}
+
+.brandText {
+  display: grid;
+  line-height: 1.25;
+}
+
+.brandText strong {
+  font-family: var(--font-display), var(--font-arabic), serif;
+  font-size: 1.65rem;
+  font-weight: 400;
+  line-height: 1.1;
+}
+
+.brandText small {
+  color: var(--text-faint);
+  font-size: 0.75rem;
+}
+
+.nav {
+  display: flex;
+  align-items: center;
+  gap: var(--space-1);
+}
+
+.nav a {
+  position: relative;
+  padding: var(--space-2) var(--space-3);
+  border-radius: var(--radius-pill);
+  color: var(--text-muted);
+  font-size: 0.95rem;
+  font-weight: 500;
+  transition:
+    color var(--transition-fast),
+    background var(--transition-fast);
+}
+
+.nav a:hover {
+  background: var(--surface);
+  color: var(--text);
+}
+
+.nav a.active {
+  color: var(--text);
+}
+
+.nav a.active::after {
+  position: absolute;
+  inset-inline: var(--space-3);
+  inset-block-end: 0.2rem;
+  height: 2px;
+  border-radius: var(--radius-pill);
+  background: var(--accent);
+  content: "";
+}
+
+.country {
+  display: inline-flex;
+  min-height: 2.75rem;
+  align-items: center;
+  gap: var(--space-2);
+  padding-inline: var(--space-3);
+  border: 1px solid var(--border);
+  border-radius: var(--radius-pill);
+  background: var(--surface-soft);
+  color: var(--text-muted);
+  font-size: 0.875rem;
+  font-weight: 600;
+}
+
+.country svg {
+  color: var(--accent);
+}
+
+.country bdi {
+  color: var(--text-faint);
+  font-size: 0.75rem;
+}
+
+@media (max-width: 63.99rem) {
+  .nav {
+    display: none;
+  }
+}
+
+@media (max-width: 30rem) {
+  .brandText small,
+  .country span {
+    display: none;
+  }
+
+  .brandText strong {
+    font-size: 1.45rem;
+  }
+}
+
+.search {
+  flex: 0 1 17rem;
+}
+
+@media (max-width: 72rem) {
+  .search {
+    display: none;
+  }
+}

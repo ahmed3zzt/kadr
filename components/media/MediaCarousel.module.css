@@ -1,0 +1,48 @@
+.carousel {
+  position: relative;
+}
+
+.controls {
+  position: absolute;
+  inset-block-start: -4.25rem;
+  inset-inline-end: 8.5rem;
+  display: flex;
+  gap: var(--space-2);
+}
+
+.track {
+  display: grid;
+  grid-auto-flow: column;
+  gap: var(--space-4);
+  overflow-x: auto;
+  padding: var(--space-1) var(--space-1) var(--space-4);
+  scroll-snap-type: x proximity;
+  scrollbar-width: thin;
+  scrollbar-color: var(--border-strong) transparent;
+}
+
+.track > * {
+  scroll-snap-align: start;
+}
+
+.poster {
+  grid-auto-columns: clamp(9.5rem, 17vw, 13rem);
+}
+
+.backdrop {
+  grid-auto-columns: clamp(17rem, 34vw, 26rem);
+}
+
+@media (max-width: 47.99rem) {
+  .controls {
+    display: none;
+  }
+
+  .poster {
+    grid-auto-columns: 42vw;
+  }
+
+  .backdrop {
+    grid-auto-columns: 82vw;
+  }
+}

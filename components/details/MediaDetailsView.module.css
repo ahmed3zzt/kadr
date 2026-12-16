@@ -1,0 +1,312 @@
+.hero {
+  position: relative;
+  overflow: hidden;
+  border-bottom: 1px solid var(--border);
+  background: #14110c;
+}
+
+.backdrop {
+  object-fit: cover;
+  object-position: center 24%;
+}
+
+.overlay {
+  position: absolute;
+  inset: 0;
+  background: rgb(9 9 9 / 68%);
+}
+
+.heroContent {
+  position: relative;
+  z-index: 1;
+  display: grid;
+  grid-template-columns: minmax(12rem, 17.5rem) minmax(0, 1fr);
+  gap: clamp(1.5rem, 4vw, 3.5rem);
+  align-items: end;
+  padding-block: clamp(3rem, 7vw, 5.5rem);
+}
+
+.posterWrap {
+  position: relative;
+  overflow: hidden;
+  aspect-ratio: 2 / 3;
+  border: 1px solid rgb(245 241 232 / 22%);
+  border-radius: var(--radius-xl);
+  background: var(--surface);
+  box-shadow: var(--shadow-lg);
+}
+
+.poster {
+  object-fit: cover;
+}
+
+.eyebrow {
+  display: inline-flex;
+  margin: 0 0 var(--space-3);
+  padding: var(--space-1) var(--space-3);
+  border: 1px solid rgb(227 168 43 / 55%);
+  border-radius: var(--radius-pill);
+  background: rgb(9 9 9 / 72%);
+  color: var(--accent-hover);
+  font-weight: 700;
+}
+
+.heroText h1 {
+  max-width: 18ch;
+  margin: 0;
+  font-size: clamp(3rem, 6vw, 5.2rem);
+  line-height: 1.28;
+  text-wrap: balance;
+}
+
+.localizedTitle {
+  margin: var(--space-2) 0 0;
+  color: var(--text-muted);
+  font-size: 1.1rem;
+}
+
+.tagline {
+  margin: var(--space-3) 0 0;
+  color: var(--accent-hover);
+  font-style: italic;
+}
+
+.meta {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: var(--space-3);
+  margin-top: var(--space-5);
+  color: var(--text-muted);
+  font-weight: 600;
+}
+
+.meta span {
+  display: inline-flex;
+  align-items: center;
+  gap: var(--space-1);
+}
+
+.genres {
+  display: flex;
+  flex-wrap: wrap;
+  gap: var(--space-2);
+  margin-top: var(--space-4);
+}
+
+.genres a {
+  padding: var(--space-1) var(--space-3);
+  border: 1px solid rgb(245 241 232 / 24%);
+  border-radius: var(--radius-pill);
+  background: rgb(9 9 9 / 58%);
+  color: var(--text);
+  font-weight: 600;
+}
+
+.genres a:hover {
+  border-color: rgb(227 168 43 / 60%);
+  color: var(--accent-hover);
+}
+
+.overview {
+  max-width: 48rem;
+  margin: var(--space-5) 0 0;
+  color: #ece6d9;
+  font-size: 1.08rem;
+  line-height: 1.9;
+}
+
+.actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: var(--space-3);
+  margin-top: var(--space-6);
+}
+
+.section {
+  padding-block: clamp(2.25rem, 5vw, 3.75rem);
+}
+
+.section + .section {
+  border-top: 1px solid rgb(42 42 42 / 65%);
+}
+
+.providerGroups {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, 16rem), 1fr));
+  gap: var(--space-4);
+}
+
+.providerGroup {
+  padding: var(--space-4);
+  border: 1px solid var(--border);
+  border-radius: var(--radius-lg);
+  background: var(--surface-soft);
+}
+
+.providerGroup h3 {
+  margin: 0 0 var(--space-3);
+  font-size: 1.35rem;
+}
+
+.providers {
+  display: flex;
+  flex-wrap: wrap;
+  gap: var(--space-2);
+}
+
+.provider {
+  display: inline-flex;
+  min-height: 3rem;
+  align-items: center;
+  gap: var(--space-2);
+  padding: var(--space-1) var(--space-3);
+  border: 1px solid var(--border);
+  border-radius: var(--radius-pill);
+  background: var(--surface);
+  font-weight: 600;
+}
+
+.providerLogo {
+  position: relative;
+  display: block;
+  overflow: hidden;
+  width: 2rem;
+  height: 2rem;
+  border-radius: var(--radius-sm);
+}
+
+.providerLogoImage {
+  object-fit: cover;
+}
+
+.providerLink {
+  display: inline-flex;
+  align-items: center;
+  gap: var(--space-2);
+  margin-top: var(--space-4);
+  color: var(--accent-hover);
+  font-weight: 700;
+}
+
+.peopleGrid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(10rem, 13rem));
+  gap: var(--space-4);
+}
+
+.personCard,
+.castCard {
+  display: grid;
+  gap: var(--space-1);
+}
+
+.personImage,
+.castImage {
+  position: relative;
+  display: block;
+  overflow: hidden;
+  aspect-ratio: 2 / 3;
+  margin-bottom: var(--space-2);
+  border: 1px solid var(--border);
+  border-radius: var(--radius-lg);
+  background: var(--surface);
+}
+
+.personPhoto {
+  object-fit: cover;
+  transition: transform var(--transition-base);
+}
+
+.personCard:hover .personPhoto,
+.castCard:hover .personPhoto,
+.seasonCard:hover .personPhoto {
+  transform: scale(1.035);
+}
+
+.personCard span:last-child,
+.castCard span:last-child {
+  color: var(--text-faint);
+}
+
+.seasonsGrid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(min(100%, 18rem), 1fr));
+  gap: var(--space-4);
+}
+
+.seasonCard {
+  display: grid;
+  grid-template-columns: 6.5rem minmax(0, 1fr);
+  gap: var(--space-4);
+  padding: var(--space-3);
+  border: 1px solid var(--border);
+  border-radius: var(--radius-lg);
+  background: var(--surface-soft);
+}
+
+.seasonCard:hover {
+  border-color: rgb(227 168 43 / 50%);
+}
+
+.seasonPoster {
+  position: relative;
+  display: block;
+  overflow: hidden;
+  aspect-ratio: 2 / 3;
+  border-radius: var(--radius-md);
+  background: var(--surface);
+}
+
+.seasonBody {
+  display: grid;
+  align-content: center;
+  gap: var(--space-1);
+}
+
+.seasonBody span {
+  color: var(--text-faint);
+}
+
+.facts {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, 16rem), 1fr));
+  gap: var(--space-3);
+  margin: 0;
+}
+
+.facts > div {
+  padding: var(--space-4);
+  border: 1px solid var(--border);
+  border-radius: var(--radius-lg);
+  background: var(--surface-soft);
+}
+
+.facts dt {
+  display: flex;
+  align-items: center;
+  gap: var(--space-2);
+  color: var(--text-faint);
+  font-weight: 600;
+}
+
+.facts dd {
+  margin: var(--space-2) 0 0;
+  font-weight: 700;
+  line-height: 1.7;
+}
+
+@media (max-width: 47.99rem) {
+  .heroContent {
+    grid-template-columns: 1fr;
+    align-items: start;
+  }
+
+  .posterWrap {
+    width: min(13rem, 52vw);
+  }
+
+  .heroText h1 {
+    font-size: clamp(2.7rem, 13vw, 4rem);
+  }
+}

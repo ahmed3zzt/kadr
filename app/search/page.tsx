@@ -98,6 +98,7 @@ export default async function SearchPage({
         <p>بحث كادر</p>
         <h1>{query ? `نتائج «${query}»` : "ابحث عن عمل أو شخص"}</h1>
         <SearchBox large initialQuery={query} />
+        <br />
       </header>
 
       {query ? (

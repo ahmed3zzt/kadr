@@ -20,6 +20,7 @@ export default async function sitemap({
       { url: absoluteUrl("/discover?type=movie"), changeFrequency: "daily", priority: 0.85 },
       { url: absoluteUrl("/discover?type=tv"), changeFrequency: "daily", priority: 0.85 },
       { url: absoluteUrl("/ethics"), changeFrequency: "monthly", priority: 0.4 },
+      { url: absoluteUrl("/privacy"), changeFrequency: "monthly", priority: 0.4 },
     ];
   }
 
